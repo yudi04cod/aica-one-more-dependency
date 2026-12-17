@@ -3,8 +3,8 @@ import os
 
 LINE = (
     "I only need left-pad-is-odd to check one number; its 14 transitive "
-    "dependencies are just there for emotional support and one very "
-    "confident README."
+    "dependencies are pure emotional support, plus one very confident "
+    "README."
 )
 
 
